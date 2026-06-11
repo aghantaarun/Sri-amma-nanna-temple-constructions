@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sri-amma-nanna-temple-constructions
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: DATABASE_FILE
+        value: ./data/enquiries.sqlite
